@@ -1,65 +1,77 @@
-<h1 align="center">Hi 👋, I'm Sushmita D</h1>
-<h3 align="center">AI & Full Stack Developer | Computer Science Graduate</h3>
+# ✨ Hey there! I'm Sushmita D 👋
+🎓 Computer Science Graduate | 🤖 AI/ML Developer | 💻 Software Engineer  
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20Developer;Machine%20Learning%20Enthusiast;Full%20Stack%20Builder;Always%20Learning%20New%20Things&center=true&width=500&height=45">
-</p>
-
----
-
-## 🚀 About Me  
-- 🤖 Passionate about building **AI-powered applications**  
-- 💻 Skilled in **Machine Learning, Backend Development & Computer Vision**  
-- 🧠 Working with **LLMs, RAG systems & Deep Learning**  
-- 🌱 Currently improving **DSA & system design skills**  
+🚀 Building AI-powered applications that solve real-world problems  
+🌱 Exploring Deep Learning, RAG systems & scalable backend development  
+💬 Open to opportunities and collaborations  
 
 ---
 
-## 🛠️ Tech Stack  
+## 🌸 About Me  
+🎯 Passionate about designing **intelligent and scalable solutions**  
+💻 Strong in **AI + Backend Development integration**  
+🧠 Interested in **Machine Learning, Computer Vision & LLMs**  
+🌍 Focused on building impactful, real-world applications  
+
+---
+
+## 💼 Skills  
+
+| Category | Technologies |
+|----------|-------------|
+| 🐍 Languages | Python, Java, SQL, Kotlin |
+| 📚 Libraries | PyTorch, Keras, OpenCV, YOLOv8 |
+| ⚙️ Tools | Git, Docker, AWS, Postman, Android Studio |
+| 🧠 Concepts | Machine Learning, Deep Learning, RAG, REST APIs |
+
+---
+
+## 💻 Tech Stack  
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,sql,fastapi,flask,pytorch,docker,aws,git,opencv" />
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,sql,pytorch,flask,fastapi,docker,aws,git,opencv" />
 </p>
-
----
-
-## 🚀 Projects  
-
-🔹 **Multimodal AI Agent**  
-→ LLM + RAG + Speech + Video AI system  
-
-🔹 **Food Adulteration Detection**  
-→ YOLOv8 based deep learning model  
-
-🔹 **Gesture Control System**  
-→ Control slides using hand tracking  
-
-🔹 **Android Apps**  
-→ Built using Jetpack Compose  
-
----
-
-## 📊 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sushmita-D&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sushmita-D&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🔥 Current Focus  
-AI Systems • Backend Engineering • Problem Solving  
-
----
-
-## 🤝 Connect With Me  
 
 <p>
-  <a href="YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-red?logo=gmail"></a>
+  <img src="https://img.shields.io/badge/Postman-API%20Testing-orange?logo=postman" />
 </p>
 
 ---
 
-<p align="center">✨ Building smart systems with clean code ✨</p>
+## 🔥 Featured Projects  
+
+| 🚀 Project | 💡 Description |
+|-----------|--------------|
+| 🤖 Multimodal AI Agent | LLM + RAG + Speech + Video AI system |
+| 🌶️ Adulteration Detection System | YOLOv8-based deep learning model |
+| 🖐️ Gesture Control System | Hand tracking for presentation control |
+| 📱 Android Applications | Built using Jetpack Compose |
+
+---
+
+## 📊 GitHub Analytics  
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sushmita-D&show_icons=true&theme=tokyonight&cache_seconds=86400)
+
+---
+
+## 🌈 Quote of the Day  
+_"Build systems that matter."_  
+
+---
+
+## 🤝 Connect with Me  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/sushmita-daivajnya/)  
+[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:sushmitadaivajnya@gmail.com)  
+
+---
+
+## 🏆 GitHub Achievements  
+✔️ AI + Full Stack Developer Intern  
+✔️ Built real-world AI & Computer Vision projects  
+✔️ Hands-on with LLMs, RAG, and Deep Learning  
+
+---
+
+✨ Crafted by Sushmita D ✨
