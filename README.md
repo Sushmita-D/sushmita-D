@@ -1,35 +1,62 @@
-# ✨ Hey there! I'm Sushmita D 👋
-🎓 Computer Science Graduate | 🤖 AI/ML Developer | 💻 Software Engineer  
+# ✨ Hey, I'm Sushmita D 👋
+🎓 Computer Science Graduate | 🤖 AIML & Full Stack Developer  
 
-🚀 Building AI-powered applications that solve real-world problems  
-🌱 Exploring Deep Learning, RAG systems & scalable backend development  
-💬 Open to opportunities and collaborations  
+🚀 Building intelligent applications with AI, scalable backend systems, and modern full-stack technologies  
+💻 Experienced in Java, Spring Boot, REST APIs, and AI/ML-based solutions  
+🌱 Currently exploring Deep Learning, RAG pipelines & system design  
 
 ---
 
 ## 🌸 About Me  
-🎯 Passionate about designing **intelligent and scalable solutions**  
-💻 Strong in **AI + Backend Development integration**  
-🧠 Interested in **Machine Learning, Computer Vision & LLMs**  
-🌍 Focused on building impactful, real-world applications  
+🎯 I develop **AI-powered systems combined with strong backend engineering**  
+💻 Experienced in building **end-to-end applications (AI + Full Stack)**  
+🧠 Skilled in **Machine Learning, Computer Vision, and scalable system design**  
+🌍 Focused on creating efficient, real-world impactful solutions  
 
 ---
 
 ## 💼 Skills  
 
-| Category | Technologies |
-|----------|-------------|
-| 🐍 Languages | Python, Java, SQL, Kotlin |
-| 📚 Libraries | PyTorch, Keras, OpenCV, YOLOv8 |
-| ⚙️ Tools | Git, Docker, AWS, Postman, Android Studio |
-| 🧠 Concepts | Machine Learning, Deep Learning, RAG, REST APIs |
+### 🧠 Core Strengths  
+AI/ML • Full Stack Development • Backend Engineering • Problem Solving  
+
+### 🐍 Programming  
+Python • Java • SQL • JavaScript • Kotlin  
+
+### ⚙️ Backend & Web  
+Spring Boot • REST APIs • FastAPI • Flask • Node.js  
+
+### 🎨 Frontend  
+Next.js • React • TypeScript • HTML • CSS • Tailwind  
+
+### 🤖 AI / ML  
+Machine Learning • Deep Learning • LLMs • RAG • Computer Vision  
+
+### 🛠️ Tools & Platforms  
+Git • Docker • AWS • MongoDB • GCP • Postman  
+
+---
+
+## 🔥 Featured Projects  
+
+🔹 **Multimodal Retrieval-Augmented AI System**  
+Built using TinyLlama + FAISS to process text, speech, and video with RAG architecture  
+
+🔹 **Black Pepper Adulteration Detection**  
+YOLOv8 + MobileNetV2 based deep learning pipeline with optimized inference  
+
+🔹 **Gesture-Based Slide Controller**  
+Computer vision system for hands-free presentation control (Published in JETIR)  
+
+🔹 **Full Stack E-commerce System (WellKart)**  
+Developed using Spring Boot, Next.js, and TypeScript with optimized backend APIs  
 
 ---
 
 ## 💻 Tech Stack  
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,sql,pytorch,flask,fastapi,docker,aws,git,opencv" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,kotlin,react,nextjs,nodejs,spring,fastapi,flask,docker,aws,git,mongodb" />
 </p>
 
 <p>
@@ -38,42 +65,32 @@
 
 ---
 
-## 🔥 Featured Projects  
-
-| 🚀 Project | 💡 Description |
-|-----------|--------------|
-| 🤖 Multimodal AI Agent | LLM + RAG + Speech + Video AI system |
-| 🌶️ Adulteration Detection System | YOLOv8-based deep learning model |
-| 🖐️ Gesture Control System | Hand tracking for presentation control |
-| 📱 Android Applications | Built using Jetpack Compose |
-
----
 
 ## 📊 GitHub Analytics  
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Sushmita-D&theme=tokyonight" />
 </p>
-
 ---
 
-## 🌈 Quote of the Day  
-_"Build systems that matter."_  
+## 🌈 Quote  
+_"Building intelligent systems that scale and solve real problems."_  
 
 ---
 
 ## 🤝 Connect with Me  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/sushmita-daivajnya/)  
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:sushmitadaivajnya@gmail.com)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](YOUR_LINKEDIN)  
+[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:YOUR_EMAIL)  
 
 ---
 
-## 🏆 GitHub Achievements  
-✔️ AI + Full Stack Developer Intern  
-✔️ Built real-world AI & Computer Vision projects  
-✔️ Hands-on with LLMs, RAG, and Deep Learning  
+## 🏆 Highlights  
+✔️ Android Developer Intern (Generative AI)  
+✔️ Java Full Stack Developer Intern  
+✔️ Built AI + Full Stack real-world projects  
+✔️ Experience with LLMs, RAG, and scalable backend systems  
 
 ---
 
-✨ Crafted by Sushmita D ✨
+✨ Crafted by Sushmita D
