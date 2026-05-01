@@ -51,7 +51,9 @@
 
 ## 📊 GitHub Analytics  
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sushmita-D&show_icons=true&theme=tokyonight&cache_seconds=86400)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sushmita-D&theme=tokyonight" />
+</p>
 
 ---
 
