@@ -111,7 +111,7 @@ YOLOv8 + MobileNetV2 based deep learning pipeline with optimized inference and f
 
 ## 🤝 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/sushmita-daivajnya/)
 
 [![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:sushmitadaivajnya@gmail.com)
 
