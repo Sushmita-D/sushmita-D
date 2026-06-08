@@ -1,96 +1,139 @@
+
+
 # ✨ Hey, I'm Sushmita D 👋
-🎓 Computer Science Graduate | 🤖 AIML & Full Stack Developer  
 
-🚀 Building intelligent applications with AI, scalable backend systems, and modern full-stack technologies  
-💻 Experienced in Java, Spring Boot, REST APIs, and AI/ML-based solutions  
-🌱 Currently exploring Deep Learning, RAG pipelines & system design  
+🎓 Computer Science Graduate | 💻 Software Development Engineer | 🤖 GenAI & Full Stack Developer
 
----
+🚀 Building intelligent applications with AI, scalable backend systems, and modern full-stack technologies
 
-## 🌸 About Me  
-🎯 I develop **AI-powered systems combined with strong backend engineering**  
-💻 Experienced in building **end-to-end applications (AI + Full Stack)**  
-🧠 Skilled in **Machine Learning, Computer Vision, and scalable system design**  
-🌍 Focused on creating efficient, real-world impactful solutions  
+💻 Experienced in Java, Spring Boot, REST APIs, PostgreSQL, Redis, Docker, and AI-powered software solutions
+
+🌱 Currently exploring Distributed Systems, System Design, Agentic AI, RAG Pipelines & Scalable Architectures
 
 ---
 
-## 💼 Skills  
+## 🌸 About Me
 
-### 🧠 Core Strengths  
-AI/ML • Full Stack Development • Backend Engineering • Problem Solving  
+🎯 I develop **AI-powered systems combined with strong backend engineering**
 
-### 🐍 Programming  
-Python • Java • SQL • JavaScript • Kotlin  
+💻 Experienced in building **end-to-end applications (AI + Full Stack)**
 
-### ⚙️ Backend & Web  
-Spring Boot • REST APIs • FastAPI • Flask • Node.js  
+🧠 Skilled in **Data Structures & Algorithms, Backend Development, Machine Learning, and scalable system design**
 
-### 🎨 Frontend  
-Next.js • React • TypeScript • HTML • CSS • Tailwind  
-
-### 🤖 AI / ML  
-Machine Learning • Deep Learning • LLMs • RAG • Computer Vision  
-
-### 🛠️ Tools & Platforms  
-Git • Docker • AWS • MongoDB • GCP • Postman  
+🌍 Focused on creating efficient, reliable, and real-world impactful software solutions
 
 ---
 
-## 🔥 Featured Projects  
+## 💼 Skills
 
-🔹 **Multimodal Retrieval-Augmented AI System**  
-Built using TinyLlama + FAISS to process text, speech, and video with RAG architecture  
+### 🧠 Core Strengths
 
-🔹 **Black Pepper Adulteration Detection**  
-YOLOv8 + MobileNetV2 based deep learning pipeline with optimized inference  
+Software Engineering • Backend Engineering • Full Stack Development • AI/ML • Generative AI • Problem Solving
 
-🔹 **Gesture-Based Slide Controller**  
-Computer vision system for hands-free presentation control (Published in JETIR)  
+### 🐍 Programming
 
-🔹 **Full Stack E-commerce System (WellKart)**  
-Developed using Spring Boot, Next.js, and TypeScript with optimized backend APIs  
+Python • Java • SQL • JavaScript • Kotlin
+
+### ⚙️ Backend & Web
+
+Spring Boot • REST APIs • FastAPI • Flask • Node.js • Microservices
+
+### 🎨 Frontend
+
+Next.js • React • TypeScript • HTML • CSS • Tailwind
+
+### 🤖 AI / ML
+
+Machine Learning • Deep Learning • LLMs • RAG • Agentic AI • Computer Vision • LangGraph
+
+### 🛠️ Tools & Platforms
+
+Git • Docker • AWS • PostgreSQL • Redis • MongoDB • GCP • Postman
 
 ---
 
-## 💻 Tech Stack  
+## 🔥 Featured Projects
+
+🔹 **AI Career Copilot Platform**
+
+Built a multi-agent AI platform using RAG, LangGraph, PostgreSQL, Redis, and REST APIs for ATS analysis, interview preparation, job matching, and career management.
+
+🔹 **Multimodal Retrieval-Augmented AI System**
+
+Built using TinyLlama + FAISS to process text, speech, and video with RAG architecture.
+
+🔹 **WellKart AI Try-On Platform**
+
+Developed scalable backend services using Spring Boot, FastAPI, PostgreSQL, Redis, and Docker following microservice architecture principles.
+
+🔹 **Black Pepper Adulteration Detection**
+
+YOLOv8 + MobileNetV2 based deep learning pipeline with optimized inference and food quality assessment.
+
+---
+
+## 💻 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,kotlin,react,nextjs,nodejs,spring,fastapi,flask,docker,aws,git,mongodb" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,kotlin,react,nextjs,nodejs,spring,fastapi,flask,docker,aws,git,mongodb,postgres" />
 </p>
 
 <p>
+  <img src="https://img.shields.io/badge/Redis-Caching-red?logo=redis" />
   <img src="https://img.shields.io/badge/Postman-API%20Testing-orange?logo=postman" />
+  <img src="https://img.shields.io/badge/RAG-Generative%20AI-blue" />
+  <img src="https://img.shields.io/badge/LangGraph-Agentic%20AI-green" />
 </p>
 
 ---
 
-
-## 📊 GitHub Analytics  
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sushmita-D&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sushmita-D&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
----
 
-## 🌈 Quote  
-_"Building intelligent systems that scale and solve real problems."_  
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Sushmita-D&theme=tokyonight&hide_border=true" />
+</p>
 
----
-
-## 🤝 Connect with Me  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](YOUR_LINKEDIN)  
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:YOUR_EMAIL)  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sushmita-D&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-## 🏆 Highlights  
-✔️ Android Developer Intern (Generative AI)  
-✔️ Java Full Stack Developer Intern  
-✔️ Built AI + Full Stack real-world projects  
-✔️ Experience with LLMs, RAG, and scalable backend systems  
+## 🌈 Quote
+
+*"Building intelligent systems that scale and solve real-world problems."*
+
+---
+
+## 🤝 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](YOUR_LINKEDIN)
+
+[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:sushmitadaivajnya@gmail.com)
+
+---
+
+## 🏆 Highlights
+
+✔️ Java Full Stack Development Intern
+
+✔️ Generative AI Intern
+
+✔️ Published Research Paper in JETIR
+
+✔️ Solved 100+ DSA Problems
+
+✔️ Built AI + Full Stack Real-World Projects
+
+✔️ Experience with LLMs, RAG, Agentic AI, Spring Boot, PostgreSQL, Redis, and Scalable Backend Systems
 
 ---
 
 ✨ Crafted by Sushmita D
+
+
+
