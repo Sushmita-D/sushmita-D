@@ -58,9 +58,9 @@ Git • Docker • AWS • PostgreSQL • Redis • MongoDB • GCP • Postman
 
 Built a multi-agent AI platform using RAG, LangGraph, PostgreSQL, Redis, and REST APIs for ATS analysis, interview preparation, job matching, and career management.
 
-🔹 **Multimodal Retrieval-Augmented AI System**
+🔹 **Agentic Multimodal AI Assistant**
 
-Built using TinyLlama + FAISS to process text, speech, and video with RAG architecture.
+Production-ready Agentic AI platform built with FastAPI, LangGraph, RAG, PostgreSQL, and Gemini for intelligent document understanding.
 
 🔹 **WellKart AI Try-On Platform**
 
